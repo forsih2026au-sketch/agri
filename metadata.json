@@ -1,0 +1,6 @@
+{
+  "name": "AgriSaathi",
+  "description": "Intelligent post-harvest management and farm-to-home agricultural supply chain platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
